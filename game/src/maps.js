@@ -1,0 +1,88 @@
+// Emberwatch Tactics — the three campaign maps.
+// Each map is 12×9 terrain glyphs (see TERRAIN in config.js) plus hero and
+// raider deployments. Terrain is the puzzle: a bridge chokepoint, a forest
+// ambush where cover decides duels, and a gatehouse assault on high ground.
+
+export const MAPS = [
+  {
+    id: 'bridge',
+    name: 'I. The Last Bridge',
+    objective: 'Hold the bridge — rout the raiders before they cross.',
+    intro: 'Raiders are coming over the river at dusk. Bram\'s shield is the gate now.',
+    rows: [
+      '....f..~..f.',
+      '..f....~....',
+      '....h..~.f..',
+      '..u....~....',
+      '.rr.rrr==rrr',
+      '....f..~..u.',
+      '..f....~.f..',
+      '....h..~....',
+      '.f.....~..f.',
+    ],
+    heroes: [[4, 3], [3, 2], [3, 6], [2, 4], [4, 5]],
+    raiders: [
+      { cls: 'brute', name: 'Ghor', x: 9, y: 4 },
+      { cls: 'skirmisher', name: 'Vex', x: 10, y: 3 },
+      { cls: 'crossbow', name: 'Pell', x: 11, y: 5 },
+      { cls: 'skirmisher', name: 'Rook', x: 10, y: 6 },
+      { cls: 'hexer', name: 'Mother Sable', x: 11, y: 2 },
+      { cls: 'brute', name: 'Udo', x: 11, y: 4 },
+    ],
+  },
+  {
+    id: 'pines',
+    name: 'II. Ambush in the Pines',
+    objective: 'Survive the ambush — clear the pinewood road.',
+    intro: 'The road home runs through tall pines, and the pines have eyes. Use the cover.',
+    rows: [
+      'ff..f....f.f',
+      'f..ff..u...f',
+      '..f...ff....',
+      '.rr.rrrrrr..',
+      'f..f....f.ff',
+      '...u..ff....',
+      'ff....f..u.f',
+      '.f..h....f..',
+      'f...f..ff..f',
+    ],
+    heroes: [[1, 3], [1, 4], [2, 3], [0, 4], [2, 4]],
+    raiders: [
+      { cls: 'skirmisher', name: 'Vex', x: 6, y: 1 },
+      { cls: 'skirmisher', name: 'Rook', x: 7, y: 6 },
+      { cls: 'crossbow', name: 'Pell', x: 10, y: 3 },
+      { cls: 'hexer', name: 'Mother Sable', x: 9, y: 5 },
+      { cls: 'brute', name: 'Ghor', x: 8, y: 4 },
+      { cls: 'crossbow', name: 'Tarn', x: 11, y: 1 },
+      { cls: 'brute', name: 'Udo', x: 10, y: 7 },
+    ],
+  },
+  {
+    id: 'gate',
+    name: 'III. The Gatehouse',
+    objective: 'Break the gatehouse — defeat Warlord Karg himself.',
+    intro: 'Karg holds the old gatehouse above the valley. Take the high ground, then take him.',
+    rows: [
+      '....##gg##..',
+      '..f.#....#.f',
+      '....#..u.#..',
+      '.h..##..##..',
+      '....rrgg.r..',
+      '..u....rr...',
+      '.f..h...f.h.',
+      '....f....f..',
+      '..f....u....',
+    ],
+    heroes: [[4, 8], [3, 7], [5, 8], [4, 7], [6, 8]],
+    raiders: [
+      { cls: 'warlord', name: 'Warlord Karg', x: 6, y: 1 },
+      { cls: 'brute', name: 'Ghor', x: 5, y: 2 },
+      { cls: 'brute', name: 'Udo', x: 7, y: 2 },
+      { cls: 'crossbow', name: 'Pell', x: 4, y: 0 },
+      { cls: 'crossbow', name: 'Tarn', x: 8, y: 0 },
+      { cls: 'hexer', name: 'Mother Sable', x: 6, y: 3 },
+      { cls: 'skirmisher', name: 'Vex', x: 3, y: 4 },
+      { cls: 'skirmisher', name: 'Rook', x: 9, y: 4 },
+    ],
+  },
+];
